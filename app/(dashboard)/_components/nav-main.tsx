@@ -21,7 +21,7 @@ export function NavMain({
         <SidebarMenu>
           {items.map((item) => (
             <SidebarMenuItem key={item.title}>
-              <SidebarMenuButton tooltip={item.title} render={<Link variant={"ghost"} href={item.url} className={`justify-start ${location === item.url ? 'bg-surface-container-highest' : 'text-input hover:text-foreground!'} hover:bg-surface-container-highest!`} />}>
+              <SidebarMenuButton tooltip={item.title} render={<Link variant={"ghost"} href={item.url} className={`justify-start ${location === item.url ? 'bg-surface-container-highest' : 'hover:text-foreground!'} hover:bg-surface-container-highest!`} />}>
                 {item.icon}
                 <span>{item.title}</span>
               </SidebarMenuButton>

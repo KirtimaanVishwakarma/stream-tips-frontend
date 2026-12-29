@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" fill="none">
+  <rect x="44" y="40" width="160" height="160" rx="38" fill="#FFFFFF" stroke="#E5E5E5" stroke-width="2"/>
+  <path d="M138 66L90 132H122L111 174L159 108H127L138 66Z" fill="#0A0A0A"/>
+  <text x="244" y="146" fill="#FFFFFF" font-family="'Space Grotesk', 'Inter', system-ui, -apple-system, sans-serif" font-size="84" font-weight="700" letter-spacing="-2.5">StreamTips</text>
+</svg>
